@@ -2,7 +2,7 @@
 
 - 官方题单：[LeetCode Hot 100](https://leetcode.cn/studyplan/top-100-liked/)
 - 分类参考：[luckdewei/leetcode_hot_100](https://github.com/luckdewei/leetcode_hot_100)
-- 当前本地进度：25 / 100 道本地用例通过；已建题 50 / 100。
+- 当前本地进度：25 / 100 道本地用例通过；已建题 70 / 100。
 
 状态说明：勾选 `[x]` 表示 Hot 100 目录当前本地用例通过，未勾选表示未建题、未实现或练习中，不代表官方 AC。详见 [本地验证记录](../docs/local_validation.md)。
 
@@ -84,35 +84,35 @@
 
 ## 图论（4）
 
-- [ ] 208. [实现 Trie（前缀树）](https://leetcode.cn/problems/implement-trie-prefix-tree/)（中等） — 未建题
-- [ ] 200. [岛屿数量](https://leetcode.cn/problems/number-of-islands/)（中等） — 未建题
-- [ ] 994. [腐烂的橘子](https://leetcode.cn/problems/rotting-oranges/)（中等） — 未建题
-- [ ] 207. [课程表](https://leetcode.cn/problems/course-schedule/)（中等） — 未建题
+- [ ] 208. [实现 Trie（前缀树）](https://leetcode.cn/problems/implement-trie-prefix-tree/)（中等） — [Hot100练习](../problems/hot100/51_0208_implement_trie_prefix_tree/) · 未实现
+- [ ] 200. [岛屿数量](https://leetcode.cn/problems/number-of-islands/)（中等） — [Hot100练习](../problems/hot100/52_0200_number_of_islands/) · 未实现
+- [ ] 994. [腐烂的橘子](https://leetcode.cn/problems/rotting-oranges/)（中等） — [Hot100练习](../problems/hot100/53_0994_rotting_oranges/) · 未实现
+- [ ] 207. [课程表](https://leetcode.cn/problems/course-schedule/)（中等） — [Hot100练习](../problems/hot100/54_0207_course_schedule/) · 未实现
 
 ## 回溯（8）
 
-- [ ] 51. [N 皇后](https://leetcode.cn/problems/n-queens/)（困难） — 未建题
-- [ ] 46. [全排列](https://leetcode.cn/problems/permutations/)（中等） — 未建题
-- [ ] 131. [分割回文串](https://leetcode.cn/problems/palindrome-partitioning/)（中等） — 未建题
-- [ ] 79. [单词搜索](https://leetcode.cn/problems/word-search/)（中等） — 未建题
-- [ ] 78. [子集](https://leetcode.cn/problems/subsets/)（中等） — 未建题
-- [ ] 22. [括号生成](https://leetcode.cn/problems/generate-parentheses/)（中等） — 未建题
-- [ ] 17. [电话号码的字母组合](https://leetcode.cn/problems/letter-combinations-of-a-phone-number/)（中等） — 未建题
-- [ ] 39. [组合总和](https://leetcode.cn/problems/combination-sum/)（中等） — 未建题
+- [ ] 51. [N 皇后](https://leetcode.cn/problems/n-queens/)（困难） — [Hot100练习](../problems/hot100/55_0051_n_queens/) · 未实现
+- [ ] 46. [全排列](https://leetcode.cn/problems/permutations/)（中等） — [Hot100练习](../problems/hot100/56_0046_permutations/) · 未实现
+- [ ] 131. [分割回文串](https://leetcode.cn/problems/palindrome-partitioning/)（中等） — [Hot100练习](../problems/hot100/57_0131_palindrome_partitioning/) · 未实现
+- [ ] 79. [单词搜索](https://leetcode.cn/problems/word-search/)（中等） — [Hot100练习](../problems/hot100/58_0079_word_search/) · 未实现
+- [ ] 78. [子集](https://leetcode.cn/problems/subsets/)（中等） — [Hot100练习](../problems/hot100/59_0078_subsets/) · 未实现
+- [ ] 22. [括号生成](https://leetcode.cn/problems/generate-parentheses/)（中等） — [Hot100练习](../problems/hot100/60_0022_generate_parentheses/) · 未实现
+- [ ] 17. [电话号码的字母组合](https://leetcode.cn/problems/letter-combinations-of-a-phone-number/)（中等） — [Hot100练习](../problems/hot100/61_0017_letter_combinations_of_a_phone_number/) · 未实现
+- [ ] 39. [组合总和](https://leetcode.cn/problems/combination-sum/)（中等） — [Hot100练习](../problems/hot100/62_0039_combination_sum/) · 未实现
 
 ## 二分查找（6）
 
-- [ ] 34. [在排序数组中查找元素的第一个和最后一个位置](https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/)（中等） — 未建题
-- [ ] 4. [寻找两个正序数组的中位数](https://leetcode.cn/problems/median-of-two-sorted-arrays/)（困难） — 未建题
-- [ ] 153. [寻找旋转排序数组中的最小值](https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array/)（中等） — 未建题
-- [ ] 74. [搜索二维矩阵](https://leetcode.cn/problems/search-a-2d-matrix/)（中等） — 未建题
-- [ ] 35. [搜索插入位置](https://leetcode.cn/problems/search-insert-position/)（简单） — 未建题
-- [ ] 33. [搜索旋转排序数组](https://leetcode.cn/problems/search-in-rotated-sorted-array/)（中等） — 未建题
+- [ ] 34. [在排序数组中查找元素的第一个和最后一个位置](https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/)（中等） — [Hot100练习](../problems/hot100/63_0034_find_first_and_last_position_of_element_in_sorted_array/) · 未实现
+- [ ] 4. [寻找两个正序数组的中位数](https://leetcode.cn/problems/median-of-two-sorted-arrays/)（困难） — [Hot100练习](../problems/hot100/64_0004_median_of_two_sorted_arrays/) · 未实现
+- [ ] 153. [寻找旋转排序数组中的最小值](https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array/)（中等） — [Hot100练习](../problems/hot100/65_0153_find_minimum_in_rotated_sorted_array/) · 未实现
+- [ ] 74. [搜索二维矩阵](https://leetcode.cn/problems/search-a-2d-matrix/)（中等） — [Hot100练习](../problems/hot100/66_0074_search_a_2d_matrix/) · 未实现
+- [ ] 35. [搜索插入位置](https://leetcode.cn/problems/search-insert-position/)（简单） — [Hot100练习](../problems/hot100/67_0035_search_insert_position/) · 未实现
+- [ ] 33. [搜索旋转排序数组](https://leetcode.cn/problems/search-in-rotated-sorted-array/)（中等） — [Hot100练习](../problems/hot100/68_0033_search_in_rotated_sorted_array/) · 未实现
 
 ## 栈（5）
 
-- [ ] 394. [字符串解码](https://leetcode.cn/problems/decode-string/)（中等） — 未建题
-- [ ] 155. [最小栈](https://leetcode.cn/problems/min-stack/)（中等） — 未建题
+- [ ] 394. [字符串解码](https://leetcode.cn/problems/decode-string/)（中等） — [Hot100练习](../problems/hot100/69_0394_decode_string/) · 未实现
+- [ ] 155. [最小栈](https://leetcode.cn/problems/min-stack/)（中等） — [Hot100练习](../problems/hot100/70_0155_min_stack/) · 未实现
 - [ ] 20. [有效的括号](https://leetcode.cn/problems/valid-parentheses/)（简单） — 未建题
 - [ ] 84. [柱状图中最大的矩形](https://leetcode.cn/problems/largest-rectangle-in-histogram/)（困难） — 未建题
 - [ ] 739. [每日温度](https://leetcode.cn/problems/daily-temperatures/)（中等） — 未建题
