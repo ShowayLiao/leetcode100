@@ -54,7 +54,6 @@ def solve() -> None:
         if head1.val<head2.val:
             cur.next = head1
             head1 = head1.next
-
         else:
 
             cur.next = head2
@@ -62,16 +61,21 @@ def solve() -> None:
 
         cur = cur.next
 
+
     cur.next = head1 if head1 else head2
 
     if dummy.next is None:
         print("empty")
         return
 
-    list = [node.val for node in dummy.next]
+    ans = []
+
+    for node in dummy.next:
+        ans.append(node.val)
 
 
-    print(*list)
+    print(*ans)
+
 
     
 

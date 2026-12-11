@@ -20,4 +20,19 @@
 
 1 ≤ n ≤ 10000；数组元素均在 [-5000, 5000] 内，且互不相同。
 
-首个本地示例见 [tests/01.in](tests/01.in) 和 [tests/01.out](tests/01.out)，全部用例位于 tests/。
+## 示例
+
+**输入**
+
+```text
+5
+4 5 1 2 3
+```
+
+**输出**
+
+```text
+1
+```
+
+[tests/03.in](tests/03.in) · [tests/03.out](tests/03.out)

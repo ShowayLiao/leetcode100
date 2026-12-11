@@ -15,37 +15,42 @@ def solve() -> None:
 
     right = None
 
-    vals = sorted((int(data[i]),int(data[i+1])) for i in range(1,2*n+1,2))
+    vals = sorted([(int(data[i]),int(data[i+1])) for i in range(1,2*n+1,2)])
 
     ans = []
 
-    for v in vals:
+    for a in vals:
 
-        cl,cr = v
+        cl,cr = a
 
         if left is None:
-            left,right = cl,cr
-
+            left = cl
+            right = cr
             continue
 
-        if cl>right:
-
-            ans.append((left,right))
-            left,right = cl,cr
+        if cl<=right:
+            if cr>right:
+                right = cr
 
         else:
 
-            right = cr if cr>=right else right
+            ans.append((left,right))
+
+            left = cl
+            right = cr
 
 
     ans.append((left,right))
 
-
     print(len(ans))
 
-    for a in ans:
 
+    for a in ans:
         print(*a)
+
+
+
+
 
 
 

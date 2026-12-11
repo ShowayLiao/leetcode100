@@ -3,82 +3,44 @@ import heapq
 
 class Node:
 
-    def __init__(self,val:int):
+    def __init__(self,val):
         self.val = val
-
         self.next = None
 
 
+    def __iter__(self):
+        cur = self
 
-def build_node(data:list)->Node:
+        while cur is not None:
 
-    if not data:
-        return
+            yield cur
 
-    dummy = Node(0)
-
-    cur =dummy
-
-
-    for d in data:
-
-        cur.next = Node(int(d))
-        cur = cur.next
+            cur = cur.next
 
 
-    return dummy.next
 
-def merge_two(a:Node,b:Node)->Node:
+
+def build_node(data:list):
 
     dummy = Node(0)
 
     cur = dummy
 
-    while a and b:
+    for d in data:
 
-        if a.val<b.val:
-            cur.next = a
-            a = a.next
-
-        else:
-            cur.next = b
-            b = b.next
+        cur.next = Node(int(d))
 
         cur = cur.next
-
-    cur.next = a if a else b
 
     return dummy.next
 
 
+def solve(h = None):
 
-def merge(heads:list,left:int,right:int)->Node:
-
-    if left>right:
-        return
-
-    if left==right:
-        return heads[left]
-
-
-    mid = (left+right)//2
-
-
-    a = merge(heads,left,mid)
-
-    b = merge(heads,mid+1,right)
-
-    return merge_two(a,b)
-
-
-
-
-
-def solve(h:bool=False)->None:
-
-    data = sys.stdin.buffer.read().split()
+    data = sys.stdin.read().split()
 
     if not data:
+
         return
 
     k = int(data[0])
@@ -89,56 +51,65 @@ def solve(h:bool=False)->None:
 
     heap = []
 
-    out = []
-
     for i in range(k):
 
         n = int(data[pos])
 
         pos+=1
 
-        node = build_node(data[pos:pos+n])
+        head = build_node(data[pos:pos+n])
 
-        if node:
+        if head:
 
-            heads.append(node)
+            heads.append(head)
 
-            heap.append((node.val,i,node))
+            heap.append((head.val,i,head))
 
         pos+=n
 
+    dummy = Node(0)
 
+    cur = dummy
+    
     if h:
+
         heapq.heapify(heap)
 
+        
+
         while heap:
-            _,i,node = heapq.heappop(heap)
 
-            out.append(node.val)
+            v,i,node = heapq.heappop(heap)
 
-            nxt = node.next
+            cur.next = node
 
-            if nxt:
-                heapq.heappush(heap,(nxt.val,i,nxt))
+            if node.next:
 
-    else:
-
-        head = merge(heads,0,len(heads)-1)
-
-        cur = head
-
-        while cur :
-            out.append(cur.val)
+                heapq.heappush(heap,(node.next.val,i,node.next))
 
             cur = cur.next
 
-    if out:
-        print(*out)
-
     else:
+
+        pass
+
+    ans = []
+
+    if dummy.next is None:
+
         print("empty")
 
+        return
+        
 
+
+    for node in dummy.next:
+
+        ans.append(node.val)
+    
+        
+    print(*ans)
+    
 
 
 

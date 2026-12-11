@@ -13,6 +13,26 @@
 
 0 <= q <= 10000。每个单词或前缀都是长度为 1 到 100 的非空 token，仅包含小写英文字母。操作格式正确，且操作名为上述三种之一。
 
-## 测试参考
+## 示例
 
-空操作序列见 tests/01.in 和 tests/01.out。
+**输入**
+
+```text
+5
+insert apple
+search apple
+search app
+startsWith app
+startsWith apply
+```
+
+**输出**
+
+```text
+true
+false
+true
+false
+```
+
+[tests/03.in](tests/03.in) · [tests/03.out](tests/03.out)

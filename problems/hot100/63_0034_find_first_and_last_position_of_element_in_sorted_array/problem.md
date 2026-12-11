@@ -20,4 +20,19 @@
 
 0 ≤ n ≤ 100000；数组元素和 target 均在 [-10^9, 10^9] 内。
 
-首个本地示例见 [tests/01.in](tests/01.in) 和 [tests/01.out](tests/01.out)，全部用例位于 tests/。
+## 示例
+
+**输入**
+
+```text
+5 2
+1 2 2 2 3
+```
+
+**输出**
+
+```text
+1 3
+```
+
+[tests/04.in](tests/04.in) · [tests/04.out](tests/04.out)

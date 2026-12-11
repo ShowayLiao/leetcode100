@@ -22,6 +22,27 @@
 - push x 中的整数满足 -1000000000 <= x <= 1000000000。
 - 输入保证执行 pop、top 或 getMin 时栈非空。
 
-## 示例与本地测试
+## 示例
 
-本地测试用例见 [tests/01.in](tests/01.in) 和 [tests/01.out](tests/01.out)。
+**输入**
+
+```text
+7
+push -2
+push 0
+push -3
+getMin
+pop
+top
+getMin
+```
+
+**输出**
+
+```text
+-3
+0
+-2
+```
+
+[tests/03.in](tests/03.in) · [tests/03.out](tests/03.out)

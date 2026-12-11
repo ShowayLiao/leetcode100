@@ -34,51 +34,48 @@ def solve():
 
     na = int(data[0])
 
-    values_a = list(map(int,data[1:1+na]))
+    va = list(map(int,data[1:1+na]))
 
     nb = int(data[1+na])
 
-    values_b = list(map(int,data[2+na:2+na+nb]))
+    vb = list(map(int,data[2+na:2+na+nb]))
 
-    share_n = int(data[2+na+nb])
+    ns = int(data[2+na+nb])
 
-    share_values = list(map(int,data[3+na+nb:]))
+    vs = list(map(int,data[3+na+nb:]))    
 
-    share_head = build_node(share_values)
+    head_share = build_node(vs)
 
-    heada = build_node(values_a,share_head)
+    head_a = build_node(va,head_share)
 
-    headb = build_node(values_b,share_head)
+    head_b = build_node(vb,head_share)
 
-    p = heada
+    p = head_a
 
-    q = headb
+    q = head_b
 
     while p is not q:
 
-        p = p.next if p else headb
-        q = q.next if q else heada
+        p = p.next if p else head_b
 
-    if p is None:
+        q = q.next if q else head_a
+
+    if p is None or q is None:
         print(-1)
         return
 
+    cur = head_a
 
-    cur = heada
+    i = 0
 
-    ans = 0
-
-    while cur is not q:
-
+    while cur is not p:
         cur = cur.next
 
-        ans+=1
+        i+=1
 
-    print(ans)
+    print(i)
 
 
-
-    
 
 
 

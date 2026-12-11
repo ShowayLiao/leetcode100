@@ -15,20 +15,21 @@ def solve()->None:
 
     right = n-1
 
-    water = min(h[left],h[right])*(right-left)
+    best_area = min(h[left],h[right])*(right-left)
 
     while left<right:
 
         if h[left]<h[right]:
-
             left+=1
 
         else:
             right-=1
 
-        water = max(water,min(h[left],h[right])*(right-left))
 
-    print(water)
+        best_area = max(best_area,min(h[left],h[right])*(right-left))
+
+
+    print(best_area)
     
     
 

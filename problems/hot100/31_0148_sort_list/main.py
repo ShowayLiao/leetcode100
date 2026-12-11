@@ -32,38 +32,33 @@ def build_node(data:list)->Node:
     return dummy.next
 
 
-def split(head)->tuple[Node,Node]:
+def split(head:Node):
 
-    dummy = Node(0)
+    slow = head
 
-    dummy.next = head
+    fast = head
 
-    slow = dummy
+    while fast is not None and fast.next is not None:
 
-    fast = dummy
-
-    while fast and fast.next:
-        fast = fast.next.next
+        pre = slow
         slow = slow.next
+        fast = fast.next.next
 
-    right = slow.next
+    pre.next = None
 
-    slow.next = None
-
-    return dummy.next,right
+    return head,slow
 
 
-def sort_two(a:Node,b:Node)->Node:
+def sort_two(a:Node,b:Node):
 
     dummy = Node(0)
 
     cur = dummy
 
     while a and b:
-
         if a.val<b.val:
             cur.next = a
-            a =a.next
+            a = a.next
 
         else:
             cur.next = b
@@ -71,12 +66,15 @@ def sort_two(a:Node,b:Node)->Node:
 
         cur = cur.next
 
+
     cur.next = a if a else b
 
     return dummy.next
 
-    
-def sort_list(head:Node)->Node:
+
+
+
+def sort(head:Node)->Node:
 
     if head is None:
         return
@@ -84,15 +82,13 @@ def sort_list(head:Node)->Node:
     if head.next is None:
         return head
 
-
     left,right = split(head)
 
-    a = sort_list(left)
+    a = sort(left)
 
-    b = sort_list(right)
+    b = sort(right)
 
     return sort_two(a,b)
-
 
 
 
@@ -110,18 +106,20 @@ def solve():
 
     n = int(data[0])
 
-    head = build_node(data[1:])
-
-    new = sort_list(head)
-
-    if new is None:
+    if n ==0:
         print("empty")
         return
 
-    out = [node.val for node in new]
+    head = build_node(data[1:])
 
-    print(*out)
-    
+    head = sort(head)
+
+    ans = []
+
+    for node in head:
+        ans.append(node.val)
+
+    print(*ans)
 
 
 

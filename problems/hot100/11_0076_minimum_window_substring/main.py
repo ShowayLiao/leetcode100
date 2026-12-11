@@ -11,6 +11,8 @@ def solve() -> None:
 
     s = data[0]
 
+    n = len(s)
+
     t = data[1]
 
     need = Counter(t)
@@ -19,11 +21,11 @@ def solve() -> None:
 
     valid = 0
 
-    start = 0
-
     left = 0
 
-    best_len = len(s)+1
+    lenth = n+1
+
+    start = 0
 
     for i,c in enumerate(s):
 
@@ -35,31 +37,31 @@ def solve() -> None:
 
         while valid==len(need):
 
-            lenth = i-left+1
+            if i-left+1<lenth:
 
-            if lenth<best_len:
+                lenth = i-left+1
 
-                best_len = lenth
                 start = left
 
             left+=1
 
-            if s[left-1] in windows:
+            if windows.get(s[left-1],0):
 
-                if windows[s[left-1]]==need[s[left-1]]:
+                if windows[s[left-1]] == need[s[left-1]]:
                     valid-=1
 
                 windows[s[left-1]]-=1
 
+    
 
-    if best_len>len(s):
-        print(
+    ch = s[start:start+lenth]
 
-        )
 
+    if lenth<=n:
+        print(ch)
     else:
+        print()
 
-        print(s[start:start+best_len])
 
 
 

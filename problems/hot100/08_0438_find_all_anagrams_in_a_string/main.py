@@ -16,16 +16,19 @@ def solve()->None:
 
     windows = [0 for _ in range(26)]
 
-    ans = []
+    for c in p:
+
+        need[ord(c)-ord("a")]+=1
 
     for i in range(np):
 
-        need[ord(p[i])-ord("a")]+=1
         windows[ord(s[i])-ord("a")]+=1
 
-    if need==windows:
-        ans.append(0)
+    ans = []
 
+    if windows == need:
+
+        ans.append(0)
 
     for i in range(np,ns,1):
 
@@ -36,13 +39,11 @@ def solve()->None:
         if windows==need:
             ans.append(i-np+1)
 
-    n_ans = len(ans)
+    print(len(ans))
 
-    print(n_ans)
-
-    if n_ans>0:
-
+    if len(ans)!=0:
         print(*ans)
+        
 
 
 

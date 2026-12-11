@@ -6,23 +6,22 @@ def solve()->None:
 
     n = int(data[0])
 
-    values = list(map(int,data[1:]))
+    vals = list(map(int,data[1:]))
 
-    vals = sorted(values)
+    vals.sort()
 
     ans = []
 
-    for i,d in enumerate(vals):
+    for i,v in enumerate(vals):
 
-        if i>0 and vals[i]==vals[i-1]:
+        if i>0 and vals[i-1]==v:
             continue
 
+        t = -v
 
         left = i+1
 
         right = n-1
-
-        t = -d
 
         while left<right:
 
@@ -30,7 +29,7 @@ def solve()->None:
 
             if total==t:
 
-                ans.append((d,vals[left],vals[right]))
+                ans.append((v,vals[left],vals[right]))
 
                 left+=1
 
@@ -47,7 +46,9 @@ def solve()->None:
                 right-=1
 
             else:
+
                 left+=1
+
 
     ans_n = len(ans)
 
@@ -56,8 +57,6 @@ def solve()->None:
     if ans_n>0:
         for a in ans:
             print(*a)
-
-
 
 
 

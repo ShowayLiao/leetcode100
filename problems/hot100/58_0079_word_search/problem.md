@@ -20,6 +20,21 @@
 
 1 ≤ r, c ≤ 6；1 ≤ 单词长度 ≤ 15；网格和单词仅含大写英文字母。
 
-## 示例与本地用例
+## 示例
 
-首个本地示例见 `tests/01.in` 与 `tests/01.out`。
+**输入**
+
+```text
+2 2
+AB
+CD
+ABDC
+```
+
+**输出**
+
+```text
+true
+```
+
+[tests/02.in](tests/02.in) · [tests/02.out](tests/02.out)

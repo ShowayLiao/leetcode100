@@ -24,6 +24,18 @@
 - 每个重复次数在 1 到 300 之间。
 - 解码后的字符串长度不超过 100000。
 
-## 示例与本地测试
+## 示例
 
-本地测试用例见 [tests/01.in](tests/01.in) 和 [tests/01.out](tests/01.out)。
+**输入**
+
+```text
+3[a2[c]]
+```
+
+**输出**
+
+```text
+accaccacc
+```
+
+[tests/02.in](tests/02.in) · [tests/02.out](tests/02.out)

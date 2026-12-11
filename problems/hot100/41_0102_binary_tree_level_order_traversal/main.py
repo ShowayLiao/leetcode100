@@ -55,27 +55,31 @@ def solve()->None:
 
     queue = deque([root])
 
+    ans = []
+
     while queue:
 
-        level_size = len(queue)
+        ls = len(queue)
 
-        out = []
+        ans.append([])
 
-        for _ in range(level_size):
+        for i in range(ls):
 
             node = queue.popleft()
 
-            out.append(node.val)
+            ans[-1].append(node.val)
 
             if node.left:
                 queue.append(node.left)
 
             if node.right:
+
                 queue.append(node.right)
 
 
-        print(*out)
+    for a in ans:
 
+        print(*a)
     
 
     

@@ -49,33 +49,30 @@ def solve() -> None:
     fast = head
 
     while fast and fast.next:
-
+        slow = slow.next
         fast = fast.next.next
 
-        slow = slow.next
-
-        if slow is fast:
+        if fast is slow:
             break
 
     if fast is None or fast.next is None:
-
         print(-1)
         return
 
     cur = head
 
-    count = 0
+    ans = 0
 
-    while cur is not fast:
-
+    while cur is not slow:
         cur = cur.next
-        fast = fast.next
 
-        count+=1
+        slow = slow.next
 
-    print(count)
+        ans+=1
 
-    
+    print(ans)
+
+
 
 
 

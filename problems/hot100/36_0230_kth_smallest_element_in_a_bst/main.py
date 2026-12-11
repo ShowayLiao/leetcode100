@@ -14,6 +14,7 @@ def build_tree(data:list)->TreeNode:
     if not data:
         return
 
+
     root = TreeNode(int(data[0]))
 
     queue = deque([root])
@@ -25,22 +26,21 @@ def build_tree(data:list)->TreeNode:
         node = queue.popleft()
 
         if data[index]!=b"null":
-            
+
             node.left = TreeNode(int(data[index]))
             queue.append(node.left)
 
         index+=1
 
-        if index < len(data) and data[index]!=b"null":
+        if index<len(data) and data[index]!=b"null":
 
             node.right = TreeNode(int(data[index]))
             queue.append(node.right)
 
-
         index+=1
 
-
     return root
+
 
 
 def solve()->None:
@@ -51,14 +51,13 @@ def solve()->None:
 
         return
 
-    k = int(data[1])
+    n,k = map(int,data[:2])
 
     root = build_tree(data[2:])
 
     stack = [(root,False)]
 
-    conut = 0
-
+    count = 0
 
     while stack:
 
@@ -67,22 +66,25 @@ def solve()->None:
         if node is None:
             continue
 
-
         if not visit:
 
             stack.append((node.right,False))
             stack.append((node,True))
             stack.append((node.left,False))
+            
 
         else:
 
-            conut+=1
+            count+=1
 
-            if conut==k:
+            if count==k:
                 print(node.val)
-
                 return
 
+    
+
+
+            
 
 
 

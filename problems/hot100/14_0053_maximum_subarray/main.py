@@ -19,13 +19,14 @@ def solve() -> None:
 
     ans = dp[0]
 
-    for i in range(n):
+    for i in range(1,n):
 
-        dp[i] = max(vals[i]+dp[i-1],vals[i])
+        dp[i] = max(dp[i-1]+vals[i],vals[i])
 
-        ans = max(dp[i],ans)
+        ans = max(ans,dp[i])
 
     print(ans)
+        
 
 
 if __name__ == "__main__":

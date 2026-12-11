@@ -7,31 +7,28 @@ def solve()->None:
     if not data:
         return
 
-    prefix = {0:1}
-
-    n = int(data[0])
-
-    t = int(data[1])
+    n,t = map(int,data[:2])
 
     vals = list(map(int,data[2:]))
 
-    total = 0
+    prefix = {0:1}
+
+    sum = 0
 
     ans = 0
 
-    for i,v in enumerate(vals):
+    for v in vals:
 
-        total+=v
+        sum+=v
 
-        ib = prefix.get(total-t,None)
+        ans+=prefix.get(sum-t,0)
 
-        if ib is not None:
-            ans+=ib
+        prefix[sum] = prefix.get(sum,0)+1
 
-        prefix[total] = prefix.get(total,0)+1
 
 
     print(ans)
+        
             
 
 

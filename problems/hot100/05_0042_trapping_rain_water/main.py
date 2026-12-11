@@ -14,18 +14,17 @@ def solve()->None:
         print(0)
         return
 
-    heights = list(map(int,data[1:]))
+    hs = list(map(int,data[1:]))
 
     left = 0
 
     right = n-1
 
-    left_max = heights[left]
+    left_max = hs[left]
 
-    right_max = heights[right]
+    right_max = hs[right]
 
     water = 0
-
 
     while left<right:
 
@@ -33,22 +32,20 @@ def solve()->None:
 
             left+=1
 
-            left_max = max(left_max,heights[left])
+            left_max = max(left_max,hs[left])
 
-            water+= left_max-heights[left]
+            water-=(hs[left]-left_max)
 
         else:
 
             right-=1
 
-            right_max = max(right_max,heights[right])
+            right_max = max(right_max,hs[right])
 
-            water+= right_max-heights[right]
-
+            water-=(hs[right]-right_max)
 
     print(water)
-
-
+        
 
 
 if __name__ =="__main__":

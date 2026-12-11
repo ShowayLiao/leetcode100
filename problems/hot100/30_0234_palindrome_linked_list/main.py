@@ -10,17 +10,14 @@ class Node:
 def build_node(data:list)->tuple[Node,Node]:
 
     if not data:
-        return None,None
+        return
 
     dummy = Node(0)
 
     cur = dummy
 
-    pre = None
-
-    for d in data:
-
-        cur.next = Node(int(d))
+    for v in data:
+        cur.next = Node(int(v))
 
         pre = cur
 
@@ -31,6 +28,7 @@ def build_node(data:list)->tuple[Node,Node]:
     head = dummy.next
 
     head.pre = None
+
 
     return head,cur
 
@@ -43,11 +41,16 @@ def solve():
     if not data:
         return
 
+    n = int(data[0])
+
+    if n==0 or n==1:
+        print("true")
+        return
+
     head,tail = build_node(data[1:])
 
-    while head is not tail and head.pre is not tail:
-
-        if head.val!=tail.val:
+    while head.pre is not tail and head is not tail:
+        if head.val != tail.val:
             print("false")
             return
 
@@ -57,8 +60,11 @@ def solve():
     print("true")
 
     
+
+    
     
 
 
 if __name__ == "__main__":
+
     solve()

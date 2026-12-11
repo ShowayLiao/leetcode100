@@ -20,4 +20,21 @@
 
 1 ≤ r, c ≤ 100；矩阵元素和 target 均在 [-10000, 10000] 内。
 
-首个本地示例见 [tests/01.in](tests/01.in) 和 [tests/01.out](tests/01.out)，全部用例位于 tests/。
+## 示例
+
+**输入**
+
+```text
+2 3
+1 3 5
+7 9 11
+5
+```
+
+**输出**
+
+```text
+true
+```
+
+[tests/05.in](tests/05.in) · [tests/05.out](tests/05.out)

@@ -10,25 +10,30 @@ def solve()->None:
 
     s = data[0]
 
-    seen = set()
+    seen = {}
 
     left = 0
 
-    lenth = 0
+    best_lenth = 0
 
     for i,c in enumerate(s):
 
-        while c in seen:
+        while seen.get(c,0)>0:
 
-            seen.remove(s[left])
+            seen[s[left]]-=1
+
             left+=1
 
-        seen.add(c)
+        seen[c] = seen.get(c,0)+1
 
-        lenth = max(lenth,i-left+1)
+        best_lenth = max(best_lenth,i-left+1)
+
+    print(best_lenth)
+
+        
 
 
-    print(lenth)
+        
     
 
 

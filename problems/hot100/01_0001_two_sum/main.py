@@ -1,34 +1,33 @@
 import sys
 
 
-def solve()->None:
+
+def solve():
 
     data = sys.stdin.read().split()
 
-    if not data:
-
-        return
-
-    t = int(data[1])
+    n,t = map(int,data[:2])
 
     vals = list(map(int,data[2:]))
 
-    sum_dict = {}
+    found = {}
 
     for i,v in enumerate(vals):
 
-        i_b = sum_dict.get(t-v,None)
+        i_d  = found.get(t-v,None)
 
-        if i_b is not None:
-            print(i_b,i)
+        if i_d is not None:
 
+            print(i_d,i)
             return
 
-        sum_dict[v] = i
+        found[v] = i
 
     
 
 
-
 if __name__ == "__main__":
+
     solve()
+
+
