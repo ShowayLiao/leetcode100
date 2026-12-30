@@ -10,43 +10,37 @@ def solve() -> None:
 
     s = _data[-1]
 
-    s_n = len(s)
-
-    direct = [(-1,0),(0,-1),(1,0),(0,1)]
+    n = len(s)
 
     path = set()
 
-    def dfs(row:int,col:int,index:int):
+    direct = [(-1,0),(0,-1),(1,0),(0,1)]
 
-        if index==s_n:
+    def dfs(row,col,index):
+
+        if index == n:
+
             return True
-        
-        if (not 0<=row<r or 
-            not 0<=col<c or 
-            (row,col) in path or 
-            matrix[row][col]!=s[index]):
-            return False
 
+        if not 0<=row<r or not 0<=col<c or matrix[row][col]!=s[index] or (row,col) in path:
+            return False
 
         path.add((row,col))
 
-        founded = any(
-            dfs(row+rd,col+cd,index+1) for (rd,cd) in direct
-        )
+        founded = any(dfs(row+i,col+j,index+1) for (i,j) in direct)
 
-        
+        path.remove((row,col))
 
-        if founded:
-            return True
-        else:
-            path.remove((row,col))
-            return False
+        return founded
 
 
-    
+    ans = any(dfs(ii,jj,0) for ii in range(r) for jj in range(c))
 
-    print("true") if any(dfs(i,j,0) for i in range(r) for j in range(c)) else print("false")
+    if ans:
+        print("true")
 
+    else:
+        print("false")
 
 
 

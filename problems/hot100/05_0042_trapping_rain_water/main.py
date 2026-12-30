@@ -34,7 +34,7 @@ def solve()->None:
 
             left_max = max(left_max,hs[left])
 
-            water-=(hs[left]-left_max)
+            water+=left_max-hs[left]
 
         else:
 
@@ -42,10 +42,10 @@ def solve()->None:
 
             right_max = max(right_max,hs[right])
 
-            water-=(hs[right]-right_max)
+            water+=right_max-hs[right]
+
 
     print(water)
-        
 
 
 if __name__ =="__main__":

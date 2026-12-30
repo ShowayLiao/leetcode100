@@ -1,0 +1,4 @@
+3
+addNum -100000
+addNum 100000
+findMedian

@@ -16,37 +16,31 @@ def solve() -> None:
     for i in range(2,2*m+2,2):
 
         graph[int(_data[i+1])].append(int(_data[i]))
-
         indegree[int(_data[i])]+=1
 
     queue = deque([i for i in range(n) if indegree[i]==0])
 
-    unlearned = n
+    done = []
 
     while queue:
 
         course = queue.popleft()
 
-        unlearned-=1
+        done.append(course)
 
-        for pre in graph[course]:
+        for c in graph[course]:
 
-            indegree[pre]-=1
+            indegree[c]-=1
 
-            if indegree[pre]==0:
+            if indegree[c]==0:
 
-                queue.append(pre)
+                queue.append(c)
 
-        
-
-    if unlearned==0:
+    if len(done)==n:
         print("true")
 
     else:
         print("false")
-
-
-
 
 
 if __name__ == "__main__":

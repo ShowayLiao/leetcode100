@@ -19,7 +19,7 @@ def solve()->None:
 
     best = 1
 
-    for v in vals:
+    for i,v in enumerate(vals):
 
         if v-1 in uni:
             continue
@@ -31,10 +31,7 @@ def solve()->None:
             v+=1
             best = max(best,lenth)
 
-    print(best) 
-
-
-
+    print(best)
 
 
 

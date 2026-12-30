@@ -14,14 +14,14 @@ def solve()->None:
 
     for i,v in enumerate(vals):
 
-        if i>0 and vals[i-1]==v:
+        if i>0 and v==vals[i-1]:
             continue
-
-        t = -v
 
         left = i+1
 
         right = n-1
+
+        t = -v
 
         while left<right:
 
@@ -39,25 +39,24 @@ def solve()->None:
                     left+=1
 
                 while left<right and vals[right]==vals[right+1]:
+
                     right-=1
 
-            elif total>t:
-
-                right-=1
-
-            else:
+            elif total<t:
 
                 left+=1
 
+            else:
+                right-=1
 
-    ans_n = len(ans)
-
-    print(ans_n)
-
-    if ans_n>0:
+    print(len(ans))
+    if len(ans)>0:
         for a in ans:
             print(*a)
+        
 
+
+            
 
 
     

@@ -2,7 +2,7 @@
 
 - 官方题单：[LeetCode Hot 100](https://leetcode.cn/studyplan/top-100-liked/)
 - 分类参考：[luckdewei/leetcode_hot_100](https://github.com/luckdewei/leetcode_hot_100)
-- 当前本地进度：25 / 100 道本地用例通过；已建题 70 / 100。
+- 当前本地进度：25 / 100 道本地用例通过；已建题 90 / 100。
 
 状态说明：勾选 `[x]` 表示 Hot 100 目录当前本地用例通过，未勾选表示未建题、未实现或练习中，不代表官方 AC。详见 [本地验证记录](../docs/local_validation.md)。
 
@@ -113,35 +113,35 @@
 
 - [ ] 394. [字符串解码](https://leetcode.cn/problems/decode-string/)（中等） — [Hot100练习](../problems/hot100/69_0394_decode_string/) · 未实现
 - [ ] 155. [最小栈](https://leetcode.cn/problems/min-stack/)（中等） — [Hot100练习](../problems/hot100/70_0155_min_stack/) · 未实现
-- [ ] 20. [有效的括号](https://leetcode.cn/problems/valid-parentheses/)（简单） — 未建题
-- [ ] 84. [柱状图中最大的矩形](https://leetcode.cn/problems/largest-rectangle-in-histogram/)（困难） — 未建题
-- [ ] 739. [每日温度](https://leetcode.cn/problems/daily-temperatures/)（中等） — 未建题
+- [ ] 20. [有效的括号](https://leetcode.cn/problems/valid-parentheses/)（简单） — [旧本地](../problems/leetcode/0020_valid_parentheses/) · [Hot100练习](../problems/hot100/71_0020_valid_parentheses/) · 未实现
+- [ ] 84. [柱状图中最大的矩形](https://leetcode.cn/problems/largest-rectangle-in-histogram/)（困难） — [Hot100练习](../problems/hot100/72_0084_largest_rectangle_in_histogram/) · 未实现
+- [ ] 739. [每日温度](https://leetcode.cn/problems/daily-temperatures/)（中等） — [Hot100练习](../problems/hot100/73_0739_daily_temperatures/) · 未实现
 
 ## 堆（3）
 
-- [ ] 347. [前 K 个高频元素](https://leetcode.cn/problems/top-k-frequent-elements/)（中等） — 未建题
-- [ ] 295. [数据流的中位数](https://leetcode.cn/problems/find-median-from-data-stream/)（困难） — 未建题
-- [ ] 215. [数组中的第 K 个最大元素](https://leetcode.cn/problems/kth-largest-element-in-an-array/)（中等） — 未建题
+- [ ] 347. [前 K 个高频元素](https://leetcode.cn/problems/top-k-frequent-elements/)（中等） — [Hot100练习](../problems/hot100/74_0347_top_k_frequent_elements/) · 未实现
+- [ ] 295. [数据流的中位数](https://leetcode.cn/problems/find-median-from-data-stream/)（困难） — [Hot100练习](../problems/hot100/75_0295_find_median_from_data_stream/) · 未实现
+- [ ] 215. [数组中的第 K 个最大元素](https://leetcode.cn/problems/kth-largest-element-in-an-array/)（中等） — [Hot100练习](../problems/hot100/76_0215_kth_largest_element_in_an_array/) · 未实现
 
 ## 贪心（4）
 
-- [ ] 121. [买卖股票的最佳时机](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/)（简单） — 未建题
-- [ ] 763. [划分字母区间](https://leetcode.cn/problems/partition-labels/)（中等） — 未建题
-- [ ] 55. [跳跃游戏](https://leetcode.cn/problems/jump-game/)（中等） — 未建题
-- [ ] 45. [跳跃游戏 II](https://leetcode.cn/problems/jump-game-ii/)（中等） — 未建题
+- [ ] 121. [买卖股票的最佳时机](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/)（简单） — [Hot100练习](../problems/hot100/77_0121_best_time_to_buy_and_sell_stock/) · 未实现
+- [ ] 763. [划分字母区间](https://leetcode.cn/problems/partition-labels/)（中等） — [Hot100练习](../problems/hot100/78_0763_partition_labels/) · 未实现
+- [ ] 55. [跳跃游戏](https://leetcode.cn/problems/jump-game/)（中等） — [Hot100练习](../problems/hot100/79_0055_jump_game/) · 未实现
+- [ ] 45. [跳跃游戏 II](https://leetcode.cn/problems/jump-game-ii/)（中等） — [Hot100练习](../problems/hot100/80_0045_jump_game_ii/) · 未实现
 
 ## 动态规划（10）
 
-- [ ] 152. [乘积最大子数组](https://leetcode.cn/problems/maximum-product-subarray/)（中等） — 未建题
-- [ ] 416. [分割等和子集](https://leetcode.cn/problems/partition-equal-subset-sum/)（中等） — 未建题
-- [ ] 139. [单词拆分](https://leetcode.cn/problems/word-break/)（中等） — 未建题
-- [ ] 279. [完全平方数](https://leetcode.cn/problems/perfect-squares/)（中等） — 未建题
-- [ ] 198. [打家劫舍](https://leetcode.cn/problems/house-robber/)（中等） — 未建题
-- [ ] 32. [最长有效括号](https://leetcode.cn/problems/longest-valid-parentheses/)（困难） — 未建题
-- [ ] 300. [最长递增子序列](https://leetcode.cn/problems/longest-increasing-subsequence/)（中等） — 未建题
-- [ ] 118. [杨辉三角](https://leetcode.cn/problems/pascals-triangle/)（简单） — 未建题
-- [ ] 70. [爬楼梯](https://leetcode.cn/problems/climbing-stairs/)（简单） — 未建题
-- [ ] 322. [零钱兑换](https://leetcode.cn/problems/coin-change/)（中等） — 未建题
+- [ ] 152. [乘积最大子数组](https://leetcode.cn/problems/maximum-product-subarray/)（中等） — [Hot100练习](../problems/hot100/81_0152_maximum_product_subarray/) · 未实现
+- [ ] 416. [分割等和子集](https://leetcode.cn/problems/partition-equal-subset-sum/)（中等） — [Hot100练习](../problems/hot100/82_0416_partition_equal_subset_sum/) · 未实现
+- [ ] 139. [单词拆分](https://leetcode.cn/problems/word-break/)（中等） — [Hot100练习](../problems/hot100/83_0139_word_break/) · 未实现
+- [ ] 279. [完全平方数](https://leetcode.cn/problems/perfect-squares/)（中等） — [Hot100练习](../problems/hot100/84_0279_perfect_squares/) · 未实现
+- [ ] 198. [打家劫舍](https://leetcode.cn/problems/house-robber/)（中等） — [Hot100练习](../problems/hot100/85_0198_house_robber/) · 未实现
+- [ ] 32. [最长有效括号](https://leetcode.cn/problems/longest-valid-parentheses/)（困难） — [Hot100练习](../problems/hot100/86_0032_longest_valid_parentheses/) · 未实现
+- [ ] 300. [最长递增子序列](https://leetcode.cn/problems/longest-increasing-subsequence/)（中等） — [Hot100练习](../problems/hot100/87_0300_longest_increasing_subsequence/) · 未实现
+- [ ] 118. [杨辉三角](https://leetcode.cn/problems/pascals-triangle/)（简单） — [Hot100练习](../problems/hot100/88_0118_pascals_triangle/) · 未实现
+- [ ] 70. [爬楼梯](https://leetcode.cn/problems/climbing-stairs/)（简单） — [Hot100练习](../problems/hot100/89_0070_climbing_stairs/) · 未实现
+- [ ] 322. [零钱兑换](https://leetcode.cn/problems/coin-change/)（中等） — [Hot100练习](../problems/hot100/90_0322_coin_change/) · 未实现
 
 ## 多维动态规划（5）
 

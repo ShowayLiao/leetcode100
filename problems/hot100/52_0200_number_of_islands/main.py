@@ -10,39 +10,36 @@ def solve() -> None:
 
     matrix = [[int(ch) for ch in line] for line in _data[2:]]
 
-    def bfs(start_i,start_j):
+    ans = 0
 
-        queue = deque([(start_i,start_j)])
+    direct = [(-1,0),(0,-1),(1,0),(0,1)]
 
-        while queue:
+    def dfs(row_start,col_start):
 
-            row,col = queue.popleft()
+        stack = [(row_start,col_start)]
 
-            if row-1>=0 and matrix[row-1][col]==1:
-                matrix[row-1][col]=0
-                queue.append((row-1,col))
+        while stack:
 
-            if col-1>=0 and matrix[row][col-1]==1:
-                matrix[row][col-1]=0
-                queue.append((row,col-1))
+            row,col = stack.pop()
 
-            if row+1<r and matrix[row+1][col]==1:
+            if not 0<=row<r or not 0<=col<c or matrix[row][col]==0:
+                continue
 
-                matrix[row+1][col]=0
-                queue.append((row+1,col))
+            matrix[row][col] = 0
 
-            if col+1<c and matrix[row][col+1]==1:
-                matrix[row][col+1]=0
-                queue.append((row,col+1))
+            for (i,j) in direct:
+                stack.append((row+i,col+j))
 
-    ans =0
+    for ii in range(r):
 
-    for i in range(r):
-        for j in range(c):
+        for jj in range(c):
 
-            if matrix[i][j]==1:
+            if matrix[ii][jj]==1:
                 ans+=1
-                bfs(i,j)
+
+                dfs(ii,jj)
+        
+
 
     print(ans)
             

@@ -14,15 +14,14 @@ def solve():
 
     for i,v in enumerate(vals):
 
-        i_d  = found.get(t-v,None)
+        ib = found.get(t-v,None)
 
-        if i_d is not None:
-
-            print(i_d,i)
+        if ib is not None:
+            print(ib,i)
             return
 
         found[v] = i
-
+        
     
 
 

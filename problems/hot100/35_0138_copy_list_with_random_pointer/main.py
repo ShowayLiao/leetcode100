@@ -1,46 +1,33 @@
 import sys
 
 class Node:
-
-    def __init__(self,val:int,random=None,next = None):
-        self.val = val
-        self.random = random
+    def __init__(self,val,next= None,random = None):
+        self.v = val
         self.next = next
-
-    def __iter__(self):
-        cur = self
-
-        while cur is not None:
-            yield cur
-            cur = cur.next
+        self.random = random
 
 
-def build_node(data:list,n:int):
-
-    heads = []
-
-    r_list = []
+def build_list(data:list,n:int):
 
     dummy = Node(0)
 
-    cur =dummy
+    cur = dummy
+
+    random = []
+
+    node_list = []
 
     for i in range(0,2*n,2):
 
-        cur.next = Node(int(data[i]))
-
+        cur.next = Node(data[i])
         cur = cur.next
+        node_list.append(cur)
+        random.append(data[i+1])
 
-        heads.append(cur)
-        r_list.append(int(data[i+1]))
+    for i,node in enumerate(node_list):
 
-
-    for i in range(n):
-
-        if r_list[i]==-1:
-            continue
-
-        heads[i].random = heads[r_list[i]]
+        if random[i]!=-1:
+            node.random = node_list[random[i]]
 
 
     return dummy.next
@@ -48,83 +35,71 @@ def build_node(data:list,n:int):
 
 def solve():
 
-    data = sys.stdin.read().split()
+    _data = sys.stdin.read().split()
 
-    if not data:
-        return
+    n = int(_data[0])
 
-    if int(data[0])==0:
-        print(0)
-        return
+    vals = list(map(int,_data[1:]))
 
+    head = build_list(vals,n)
 
-    head = build_node(data[1:],int(data[0]))
+    copy_list = []
+
+    node_dict = {}
 
     dummy = Node(0)
 
     cur = dummy
 
-    i=0
+    for i in range(n):
 
-    node_dict = {}
+        cur.next = Node(head.v,random=head.random)
+        node_dict[head] = i
+        cur = cur.next
+        head = head.next
+        copy_list.append(cur)
 
-    heads = []
+        
 
-    for node in head:
 
-        cur.next = Node(node.val,node.random)
+    cur = dummy.next
 
-        node_dict[node] = i
+    index_list = []
 
-        i+=1
+    for i in range(n):
+
+        index = node_dict.get(cur.random,-1)
+
+        index_list.append(index)
+
+        if index!=-1:
+            cur.random = copy_list[index]
 
         cur = cur.next
 
-        heads.append(cur)
+    cur = dummy.next
 
-    new_dict = {}
+    print(len(copy_list))
 
-    i = 0
+    for i in range(n):
 
-    for node in heads:
+        print(cur.v,index_list[i])
 
-        index = node_dict.get(node.random,-1)
-
-        if index!=-1:
-
-            node.random = heads[index]
-
-        new_dict[node] = i
-        
-        i+=1
-
-    print(len(heads))
+        cur = cur.next
 
 
-    for node in heads:
+    
 
-        print(node.val,new_dict.get(node.random,-1))
+    
 
 
 
-
-
-
-        
-
-
-
-
-
-
-
-
-        
-        
 
 
 
     
+        
+
 
     
 

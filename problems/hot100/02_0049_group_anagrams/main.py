@@ -12,25 +12,35 @@ def solve()->None:
     n = int(data[0])
 
     if n==0:
-        print(0)
+        print(n)
         return
 
-    c_dict = {}
+    found = {}
 
     for c in data[1:]:
 
-        c_dict["".join(sorted(c))] = c_dict.get("".join(sorted(c)),[])
-        c_dict["".join(sorted(c))].append(c)
+        if found.get("".join(sorted(c)),[]):
+            found["".join(sorted(c))].append(c)
 
-    c_list = [sorted(d) for d in c_dict.values()]
+        else:
+            found["".join(sorted(c))] = [c]
 
-    c_list = sorted(c_list)
+    ans = []
 
-    print(len(c_list))
+    for v in found.values():
+        ans.append(sorted(v))
 
-    for c in c_list:
-        print(*c)
-        
+    ans.sort()
+
+    print(len(ans))
+
+    for a in ans:
+        print(*a)
+
+
+
+
+
 
 
 
